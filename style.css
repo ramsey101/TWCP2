@@ -1,0 +1,32 @@
+/* Custom supplementary styles */
+
+/* Smooth scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Card animation */
+.shadow-lg {
+    transition: all 0.3s ease;
+}
+
+/* Link hover animation */
+a {
+    text-decoration: none;
+}
+
+/* Button animation */
+button {
+    transition: all 0.3s ease;
+}
+
+/* Responsive images */
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Section padding */
+section {
+    scroll-margin-top: 70px;
+}

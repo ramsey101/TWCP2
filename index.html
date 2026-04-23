@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ArenaGamingCI - Gaming Universe Blog</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-gray-900 text-white">
+    <!-- HEADER / NAVIGATION -->
+    <header class="bg-gray-800 shadow-lg sticky top-0 z-50 border-b-4 border-red-600">
+        <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-red-500">🎮 ArenaGamingCI</div>
+            <ul class="hidden md:flex space-x-8 text-gray-300">
+                <li><a href="#featured" class="hover:text-red-500">Home</a></li>
+                <li><a href="#recent" class="hover:text-red-500">News</a></li>
+                <li><a href="#newsletter" class="hover:text-red-500">Subscribe</a></li>
+                <li><a href="#contact" class="hover:text-red-500">Contact</a></li>
+            </ul>
+            <button class="md:hidden bg-red-600 text-white px-4 py-2 rounded">Menu</button>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="bg-gradient-to-r from-red-700 to-black text-white py-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Welcome to ArenaGamingCI</h1>
+            <p class="text-lg md:text-xl mb-8">Your Ultimate Gaming Universe - EA FC, Tekken 8, Warzone, Fortnite & More</p>
+            <button class="bg-red-600 text-white px-8 py-3 rounded-lg font-bold hover:bg-red-700">Explore Games</button>
+        </div>
+    </section>
+
+    <!-- FEATURED POSTS SECTION -->
+    <section id="featured" class="py-16 bg-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12 text-red-500">Featured Game Reviews</h2>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Card 1 -->
+                <div class="bg-gray-700 rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition border-2 border-yellow-500">
+                    <img src="https://images.ctfassets.net/i92rifgawgzm/5RjnfbpTzgtoAzuam2uHv/c0b53720e5d29f74f0fdeac018fda712/FUT_26_Chemistry.jpg" alt="EA FC 25" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-yellow-400">EA FC 25: Ultimate Team Guide</h3>
+                        <p class="text-gray-300 mb-4">Master the meta with our complete guide to building the perfect Ultimate Team squad this season...</p>
+                        <a href="#" class="text-red-400 font-semibold hover:text-red-300">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="bg-gray-700 rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition border-2 border-blue-500">
+                    <img src="https://images.wallpapersden.com/image/download/tekken-8-marshall-law_bmdqaWuUmZqaraWkpJRobWllrWdma2U.jpg" alt="Tekken 8" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-blue-400">Tekken 8: Pro Fighting Tips</h3>
+                        <p class="text-gray-300 mb-4">Learn combos and strategies from pro players to dominate the online ranked ladder...</p>
+                        <a href="#" class="text-red-400 font-semibold hover:text-red-300">Read More →</a>
+                    </div>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="bg-gray-700 rounded-lg shadow-lg overflow-hidden hover:shadow-xl transition border-2 border-cyan-500">
+                    <img src="https://wallpaper.forfun.com/fetch/16/16926071866aa05045c1c6b937e3a34e.jpeg" alt="Warzone" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-cyan-400">Warzone: Loadout Meta 2026</h3>
+                        <p class="text-gray-300 mb-4">Discover the best weapons and loadouts dominating the Warzone battlefields right now...</p>
+                        <a href="#" class="text-red-400 font-semibold hover:text-red-300">Read More →</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORY SECTION -->
+    <section class="py-16 bg-gray-900">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12 text-red-500">Game Categories</h2>
+            
+            <div class="flex flex-wrap justify-center gap-4">
+                <span class="bg-yellow-600 text-white px-6 py-2 rounded-full text-lg font-semibold">⚽ Football Simulation</span>
+                <span class="bg-red-600 text-white px-6 py-2 rounded-full text-lg font-semibold">🔫 War Games</span>
+                <span class="bg-blue-600 text-white px-6 py-2 rounded-full text-lg font-semibold">👊 Fighting Games</span>
+                <span class="bg-purple-600 text-white px-6 py-2 rounded-full text-lg font-semibold">🎮 Battle Royale</span>
+                <span class="bg-green-600 text-white px-6 py-2 rounded-full text-lg font-semibold">💻 esports</span>
+                <span class="bg-pink-600 text-white px-6 py-2 rounded-full text-lg font-semibold">🏆 Tournaments</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- RECENT POSTS SECTION -->
+    <section id="recent" class="py-16 bg-gray-800">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold mb-12 text-red-500">Latest Gaming News</h2>
+            
+            <div class="space-y-6">
+                <!-- Post 1 -->
+                <div class="bg-gray-700 p-6 rounded-lg shadow-md hover:shadow-lg transition border-l-4 border-yellow-500">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold text-yellow-400 mb-2">EA FC 25: New TOTW Cards Released</h3>
+                            <p class="text-gray-300">Exciting new Team of the Week lineup featuring top performers from this weekend's matches...</p>
+                        </div>
+                        <span class="text-sm text-gray-400 whitespace-nowrap ml-4">April 22, 2026</span>
+                    </div>
+                </div>
+
+                <!-- Post 2 -->
+                <div class="bg-gray-700 p-6 rounded-lg shadow-md hover:shadow-lg transition border-l-4 border-cyan-500">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold text-cyan-400 mb-2">Warzone: Season 3 Map Update</h3>
+                            <p class="text-gray-300">The new Warzone season brings major map changes, new weapons, and balance updates...</p>
+                        </div>
+                        <span class="text-sm text-gray-400 whitespace-nowrap ml-4">April 20, 2026</span>
+                    </div>
+                </div>
+
+                <!-- Post 3 -->
+                <div class="bg-gray-700 p-6 rounded-lg shadow-md hover:shadow-lg transition border-l-4 border-blue-500">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold text-blue-400 mb-2">Tekken 8: Pro Tournament Finals</h3>
+                            <p class="text-gray-300">Watch the most intense fighting game moments from the Tekken World Tour finals...</p>
+                        </div>
+                        <span class="text-sm text-gray-400 whitespace-nowrap ml-4">April 18, 2026</span>
+                    </div>
+                </div>
+
+                <!-- Post 4 -->
+                <div class="bg-gray-700 p-6 rounded-lg shadow-md hover:shadow-lg transition border-l-4 border-purple-500">
+                    <div class="flex justify-between items-start">
+                        <div>
+                            <h3 class="text-xl font-bold text-purple-400 mb-2">Fortnite: New Battle Pass & Skins</h3>
+                            <p class="text-gray-300">The latest Fortnite update introduces exclusive cosmetics and a revamped battle pass system...</p>
+                        </div>
+                        <span class="text-sm text-gray-400 whitespace-nowrap ml-4">April 15, 2026</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER SUBSCRIPTION SECTION -->
+    <section id="newsletter" class="py-16 bg-gradient-to-r from-red-700 to-red-900 text-white">
+        <div class="max-w-2xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-4">Subscribe to ArenaGamingCI Newsletter</h2>
+            <p class="text-lg mb-8 opacity-90">Get the latest gaming news, tips, and reviews delivered straight to your inbox</p>
+            
+            <form class="flex flex-col md:flex-row gap-4">
+                <input 
+                    type="email" 
+                    placeholder="Your email address" 
+                    class="flex-1 px-6 py-3 rounded-lg text-gray-900 focus:outline-none focus:ring-2 focus:ring-yellow-400"
+                    required>
+                <button 
+                    type="submit" 
+                    class="bg-yellow-500 text-red-700 px-8 py-3 rounded-lg font-bold hover:bg-yellow-400 transition">
+                    Subscribe
+                </button>
+            </form>
+            <p class="text-sm mt-4 opacity-75">No spam, unsubscribe anytime ✓</p>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer id="contact" class="bg-black text-gray-400 py-12 border-t-4 border-red-600">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <!-- About -->
+                <div>
+                    <h3 class="text-red-500 font-bold text-lg mb-4">About ArenaGamingCI</h3>
+                    <p class="text-sm">Your ultimate destination for gaming content covering football sims, war games, fighting games, battle royales, and more.</p>
+                </div>
+
+                <!-- Quick Links -->
+                <div>
+                    <h3 class="text-red-500 font-bold text-lg mb-4">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white transition">Home</a></li>
+                        <li><a href="#" class="hover:text-white transition">All Games</a></li>
+                        <li><a href="#" class="hover:text-white transition">Reviews</a></li>
+                        <li><a href="#" class="hover:text-white transition">Community</a></li>
+                    </ul>
+                </div>
+
+                <!-- Game Categories -->
+                <div>
+                    <h3 class="text-red-500 font-bold text-lg mb-4">Game Categories</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="hover:text-white transition">EA FC & eFootball</a></li>
+                        <li><a href="#" class="hover:text-white transition">Call of Duty Warzone</a></li>
+                        <li><a href="#" class="hover:text-white transition">Tekken 8</a></li>
+                        <li><a href="#" class="hover:text-white transition">Fortnite</a></li>
+                    </ul>
+                </div>
+
+                <!-- Social Media -->
+                <div>
+                    <h3 class="text-red-500 font-bold text-lg mb-4">Follow Us</h3>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-2xl hover:text-red-500 transition">📘</a>
+                        <a href="#" class="text-2xl hover:text-red-500 transition">🐦</a>
+                        <a href="#" class="text-2xl hover:text-red-500 transition">📺</a>
+                        <a href="#" class="text-2xl hover:text-red-500 transition">🎥</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Divider -->
+            <div class="border-t border-gray-700 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-sm">&copy; 2026 ArenaGamingCI. All rights reserved.</p>
+                <div class="flex space-x-6 mt-4 md:mt-0 text-sm">
+                    <a href="#" class="hover:text-white transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-white transition">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
